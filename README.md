@@ -1,5 +1,7 @@
 # Minhas despesas
 
+> O desenvolvimento do Web e do App está reunido no [repositório Minhas Despesas](https://github.com/Fernando-Almeida582/minhas-despesas). A versão React fica na pasta [web/](https://github.com/Fernando-Almeida582/minhas-despesas/tree/main/web).
+
 Aplicação web em React com Vite, Firebase Authentication e Cloud Firestore. Permite entrar com Google ou e-mail e senha, recuperar a senha e acompanhar despesas por mês.
 
 ## Desenvolvimento local
